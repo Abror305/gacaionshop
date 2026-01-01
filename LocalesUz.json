@@ -1,0 +1,180 @@
+{
+    "subNavbar": {
+        "menu": "Menyu",
+        "allProducts": "Fikr-mulohazalar",
+        "allProductsSub": "Barcha foydalanuvchi fikrlarini ko‘ring",
+        "lottery": "Modellar",
+        "lotterySub": "Modellarni ko‘ring",
+        "new": "Yangi",
+        "newSub": "Har kuni",
+        "installment": "Bo‘lib to‘lash",
+        "phoneLabel": "Bizga qo‘ng‘iroq qiling",
+        "lang": "Til",
+        "login": "Kirish"
+    },
+    "infobar": {
+        "specialOffer": "Maxsus taklif",
+        "bestCars": "Eng yaxshi narxdagi eng zo‘r elektromobillar",
+        "login": "Kirish"
+    },
+    "sellCard": {
+        "pageTitle": "AION Elektr Avtomobillari — Sotishni boshlang",
+        "heroTitle": "AION Elektr Avtomobillari bilan boshlang",
+        "heroTitleHighlight": "Sotish",
+        "heroDesc": "AION — yangi avlod elektr avtomobillari. Premium sifat, quvvat va ekologik xavfsizlik.",
+        "features": {
+            "distanceTitle": "450 km masofa",
+            "distanceDesc": "Bir to‘liq zaryaddan uzoq masofa.",
+            "warrantyTitle": "5 yillik kafolat",
+            "warrantyDesc": "Rasmiy xizmat ko‘rsatish qo‘llab-quvvatlashi.",
+            "qualityTitle": "Premium sifat",
+            "qualityDesc": "Sinovdan o‘tgan va tasdiqlangan.",
+            "ratingTitle": "Yuqori reyting",
+            "ratingDesc": "Eng ishonchli brend."
+        },
+        "startSelling": "Sotishni boshlang",
+        "premiumModels": "AION Premium modellari",
+        "modelTitle": "AION S — Premium Sedan",
+        "modelDesc": "Elektr texnologiyalari va zamonaviy dizayn bilan yaratilgan.",
+        "modelFeatures": {
+            "rating": "4.9 yulduzli reyting",
+            "speed": "0–100 km/h: 6.7s",
+            "onlineService": "Onlayn xizmat nazorati"
+        },
+        "galleryTitle": "AION Model Galereyasi",
+        "modalTitle": "Sotuvchi ma’lumotlari",
+        "form": {
+            "fullName": "To‘liq ism",
+            "region": "Qaysi shahar/tuman (Toshkent, Samarqand...)",
+            "carModel": "Avtomobil modelingiz (AION S, AION Y...)",
+            "aboutYou": "O‘zingiz haqida qisqacha ma’lumot",
+            "aboutCar": "Avtomobil haqida",
+            "cancel": "Bekor qilish",
+            "submit": "Yuborish",
+            "sending": "Yuborilmoqda..."
+        },
+        "successMessage": "Ma’lumot muvaffaqiyatli yuborildi!",
+        "errorMessage": "Xatolik yuz berdi!"
+    },
+    "home": {
+        "popularModels": "Mashhur GAC Aion modellari",
+        "itemsAvailable": "{{count}} ta mavjud",
+        "discoverCollection": "Kolleksiyamizni kashf eting"
+    },
+    "products": {
+        "gotoProduct": "Mahsulotga o‘tish",
+        "addedToCart": "Savatchaga qo‘shildi",
+        "addToCart": "Savatchaga qo‘shish",
+        "addedToFavorite": "Sevimlilarga qo‘shildi",
+        "removedFromFavorite": "Sevimlilardan o‘chirildi",
+        "toggleFavorite": "Sevimlini almashtirish",
+        "months": "oylar"
+    },
+    "categoriesTitle": "Modellar",
+    "categories": {
+        "all": "Barcha modellari",
+        "AION V": "AION V",
+        "AION Y": "AION Y",
+        "AION S": "AION S",
+        "AION MAX": "AION MAX",
+        "new": "Yangi kelganlar"
+    },
+    "installment_page": {
+        "title": "Transport vositalarini bo‘lib to‘lash",
+        "meta_description": "AION V, AION Y, AION S, AION MAX va boshqa transport vositalari uchun qulay bo‘lib to‘lash rejasi mavjud."
+    },
+    "general": {
+        "found_products": "Topildi: {{count}} ta transport vositasi",
+        "no_products_found": "Bu kategoriyada transport vositalari topilmadi"
+    },
+    "hero": {
+        "heroHeading": "GAC Aion elektr",
+        "heroSub": "Ishlash, hashamat va innovatsiyaning mukammal uyg‘unligini his eting.",
+        "heroButton": "Batafsil kashf eting",
+        "scrollText": "Pastga siljiting"
+    },
+    "brake": {
+        "brakeTitle": "Tormoz tizimi",
+        "brakeSubtitle": "Xavfsizlik va nazoratning yangi standarti",
+        "frontBrake": "Old tormozlar",
+        "frontBrakeValue": "Ventilyatsiyalangan disk",
+        "rearBrake": "Orqa tormozlar",
+        "rearBrakeValue": "Disk tormozlar",
+        "abs": "ABS",
+        "absValue": "Antiblokirovka tizimi",
+        "ebd": "EBD",
+        "ebdValue": "Elektron tormoz taqsimoti",
+        "esp": "ESP",
+        "espValue": "Elektron barqarorlik dasturi",
+        "brakeAssist": "Tormoz yordamchisi",
+        "brakeAssistValue": "Yordamchi tormozlash",
+        "batteryTitle": "Batareya va quvvat",
+        "batterySubtitle": "Zamonaviy energiya saqlash texnologiyasi",
+        "batteryType": "Batareya turi",
+        "batteryTypeDesc": "Lityum temir fosfat - xavfsiz va bardoshli",
+        "power": "Quvvat",
+        "powerDesc": "204 ot kuchiga teng",
+        "interiorTitle": "Salon",
+        "interiorSubtitle": "Zamonaviy dizayn va qulaylik",
+        "digitalPanel": "Raqamli panel",
+        "digitalPanelDesc": "Rangli raqamli panel",
+        "sensorScreen": "Sensor ekran",
+        "sensorScreenDesc": "Katta markaziy multimedia ekran",
+        "climate": "Iqlim boshqaruvi",
+        "climateValue": "Avtomatik",
+        "climateDesc": "Ikki zonali iqlim tizimi",
+        "panorama": "Panoramalik tom",
+        "panoramaValue": "Elektr",
+        "panoramaDesc": "Elektr panoramalik soyali"
+    },
+    "feedback": {
+        "shareExperience": "Tajribalaringizni biz bilan bo‘lishing",
+        "addFeedback": "Feedback qo‘shish",
+        "noFeedbacks": "Hozircha feedbacklar yo‘q",
+        "beFirst": "Tajribalaringizni birinchi bo‘lib baham ko‘ring!",
+        "writeComment": "Iltimos, feedback yozing",
+        "submitFeedback": "Feedback yuborish",
+        "loginPrompt": "Iltimos, login qiling",
+        "yourName": "Ismingiz",
+        "yourComment": "Feedbackingiz",
+        "commentPlaceholder": "Tajribalaringiz haqida yozing...",
+        "rating": "Baholash",
+        "fetchError": "Feedbacklarni olishda xato",
+        "submitError": "Feedback yuborishda xato",
+        "anonymous": "Anonim"
+    },
+    "singleProduct": {
+        "featuresTab": "Xususiyatlar",
+        "warrantyTab": "Kafolat",
+        "backToGallery": "Galereyaga qaytish",
+        "addRating": "Reyting qo'shish",
+        "noDescription": "Mahsulot tavsifi mavjud emas",
+        "specsTitle": "Texnik xususiyatlar",
+        "maxRange": "Maksimal masofa (km)",
+        "acceleration": "Tezlanish (0-100 km/h)",
+        "power": "Quvvat (kW)",
+        "topSpeed": "Eng yuqori tezlik (km/h)",
+        "drivetrain": "Drayv tizimi",
+        "chargingTime": "Zaryad vaqti",
+        "freeDelivery": "Yetkazib berish bepul",
+        "offertaButton": "Offerta otkazish",
+        "warrantyTitle": "5 Yillik Kengaytirilgan Kafolat",
+        "warrantyDesc": "Avtomobilga 5 yil yoki 100,000 km masofagacha kafolat beriladi.",
+        "noFeatures": "Qo'shimcha xususiyatlar mavjud emas",
+        "linkCopied": "Link nusxalandi",
+        "reviews": "reviews",
+        "views": "views"
+    },
+    "banners": {
+        "title": "BARCHA BANNERLAR"
+    },
+    "discover": {
+        "title": "Kashf eting",
+        "subtitle": "Kelajak uchun yaratilgan elektr modellari bilan tanishing.",
+        "loading": "Mashhur modellar yuklanmoqda...",
+        "more": "Batafsil",
+        "viewModel": "{{title}} ni ko‘rish"
+    },
+    "about": "AutoMarket – Premium sifatli elektron avtomobillar. Eng yaxshi takliflar faqat shu yerda!",
+    "rights": "Barcha huquqlar himoyalangan."
+}

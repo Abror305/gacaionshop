@@ -1,0 +1,180 @@
+{
+    "subNavbar": {
+        "menu": "Menu",
+        "allProducts": "Feedbacks",
+        "allProductsSub": "See all user feedbacks",
+        "lottery": "Models",
+        "lotterySub": "View models",
+        "new": "New",
+        "newSub": "Every day",
+        "installment": "Installment",
+        "phoneLabel": "Call us",
+        "lang": "Language",
+        "login": "Login"
+    },
+    "infobar": {
+        "specialOffer": "Special Offer",
+        "bestCars": "Best electric cars at the best price",
+        "look": "View"
+    },
+    "sellCard": {
+        "pageTitle": "AION Electric Vehicles — Start Selling",
+        "heroTitle": "Start with AION Electric Vehicles",
+        
+        "heroDesc": "AION is a new generation of electric vehicles. Premium quality, power and eco safety.",
+        "features": {
+            "distanceTitle": "450 km range",
+            "distanceDesc": "Long distance on a single charge.",
+            "warrantyTitle": "5-year warranty",
+            "warrantyDesc": "Official service support.",
+            "qualityTitle": "Premium quality",
+            "qualityDesc": "Tested and certified.",
+            "ratingTitle": "High rating",
+            "ratingDesc": "One of the most trusted brands."
+        },
+        "startSelling": "Start selling",
+        "premiumModels": "AION Premium Models",
+        "modelTitle": "AION S — Premium Sedan",
+        "modelDesc": "Created with electric technologies and modern design.",
+        "modelFeatures": {
+            "rating": "4.9 star rating",
+            "speed": "0–100 km/h: 6.7s",
+            "onlineService": "Online service monitoring"
+        },
+        "galleryTitle": "AION Model Gallery",
+        "modalTitle": "Seller Information",
+        "form": {
+            "fullName": "Full name",
+            "region": "City / Region (Tashkent, Samarkand...)",
+            "carModel": "Your car model (AION S, AION Y...)",
+            "aboutYou": "Short info about you",
+            "aboutCar": "About the car",
+            "cancel": "Cancel",
+            "submit": "Submit",
+            "sending": "Sending..."
+        },
+        "successMessage": "Information submitted successfully!",
+        "errorMessage": "An error occurred!"
+    },
+    "home": {
+        "popularModels": "Popular GAC Aion models",
+        "itemsAvailable": "{{count}} items available",
+        "discoverCollection": "Discover our collection"
+    },
+    "products": {
+        "gotoProduct": "Go to product",
+        "addedToCart": "Added to cart",
+        "addToCart": "Add to cart",
+        "addedToFavorite": "Added to favorites",
+        "removedFromFavorite": "Removed from favorites",
+        "toggleFavorite": "Toggle favorite",
+        "months": "months"
+    },
+    "categoriesTitle": "Categories",
+    "categories": {
+        "all": "All models",
+        "AION V": "AION V",
+        "AION Y": "AION Y",
+        "AION S": "AION S",
+        "AION MAX": "AION MAX",
+        "new": "New arrivals"
+    },
+    "installment_page": {
+        "title": "Vehicle installment plans",
+        "meta_description": "Convenient installment plans for AION V, AION Y, AION S, AION MAX and others."
+    },
+    "general": {
+        "found_products": "Found: {{count}} vehicles",
+        "no_products_found": "No vehicles found in this category"
+    },
+    "hero": {
+        "heroHeading": "GAC Aion Electric",
+        "heroSub": "Experience the perfect combination of performance, luxury and innovation.",
+        "heroButton": "Discover more",
+        "scrollText": "Scroll down"
+    },
+    "brake": {
+        "brakeTitle": "Brake system",
+        "brakeSubtitle": "A new standard of safety and control",
+        "frontBrake": "Front brakes",
+        "frontBrakeValue": "Ventilated disc",
+        "rearBrake": "Rear brakes",
+        "rearBrakeValue": "Disc brakes",
+        "abs": "ABS",
+        "absValue": "Anti-lock braking system",
+        "ebd": "EBD",
+        "ebdValue": "Electronic brakeforce distribution",
+        "esp": "ESP",
+        "espValue": "Electronic stability program",
+        "brakeAssist": "Brake assist",
+        "brakeAssistValue": "Emergency braking assistance",
+        "batteryTitle": "Battery and power",
+        "batterySubtitle": "Modern energy storage technology",
+        "batteryType": "Battery type",
+        "batteryTypeDesc": "Lithium iron phosphate — safe and durable",
+        "power": "Power",
+        "powerDesc": "204 horsepower",
+        "interiorTitle": "Interior",
+        "interiorSubtitle": "Modern design and comfort",
+        "digitalPanel": "Digital panel",
+        "digitalPanelDesc": "Color digital dashboard",
+        "sensorScreen": "Touch screen",
+        "sensorScreenDesc": "Large central multimedia display",
+        "climate": "Climate control",
+        "climateValue": "Automatic",
+        "climateDesc": "Dual-zone climate system",
+        "panorama": "Panoramic roof",
+        "panoramaValue": "Electric",
+        "panoramaDesc": "Electric panoramic shade"
+    },
+    "feedback": {
+        "shareExperience": "Share your experience with us",
+        "addFeedback": "Add Feedback",
+        "noFeedbacks": "No feedbacks yet",
+        "beFirst": "Be the first to share your experience!",
+        "writeComment": "Please write a feedback",
+        "submitFeedback": "Submit Feedback",
+        "loginPrompt": "Please log in",
+        "yourName": "Your Name",
+        "yourComment": "Your Comment",
+        "commentPlaceholder": "Tell us about your experience...",
+        "rating": "Rating",
+        "fetchError": "Error fetching feedbacks",
+        "submitError": "Error submitting feedback",
+        "anonymous": "Anonymous"
+    },
+    "singleProduct": {
+        "featuresTab": "Features",
+        "warrantyTab": "Warranty",
+        "backToGallery": "Back to gallery",
+        "addRating": "Add rating",
+        "noDescription": "Product description not available",
+        "specsTitle": "Technical specifications",
+        "maxRange": "Max range (km)",
+        "acceleration": "Acceleration (0-100 km/h)",
+        "power": "Power (kW)",
+        "topSpeed": "Top speed (km/h)",
+        "drivetrain": "Drivetrain",
+        "chargingTime": "Charging time",
+        "freeDelivery": "Free delivery",
+        "offertaButton": "Make offerta",
+        "warrantyTitle": "5-Year Extended Warranty",
+        "warrantyDesc": "Car is guaranteed for 5 years or 100,000 km.",
+        "noFeatures": "No additional features",
+        "linkCopied": "Link copied",
+        "reviews": "reviews",
+        "views": "views"
+    },
+    "banners": {
+        "title": " ALL BANNERS"
+    },
+    "discover": {
+        "title": "Discover",
+        "subtitle": "Explore curated experiences and electric performance designed for the future.",
+        "loading": "Loading popular models...",
+        "more": "Learn more",
+        "viewModel": "View {{title}}"
+    },
+    "about": "AutoMarket – Premium electric vehicles with the best offers.",
+    "rights": "All rights reserved."
+}
